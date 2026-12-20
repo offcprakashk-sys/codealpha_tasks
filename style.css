@@ -1,0 +1,115 @@
+
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+/* Calculator container */
+.calculator {
+    width: 340px;
+    padding: 25px;
+    border-radius: 20px;
+    background: #1e293b;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Display screen */
+.display {
+    width: 100%;
+    height: 85px;
+    background: #0f172a;
+    color: #ffffff;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    padding: 15px;
+    text-align: right;
+    font-size: 30px;
+}
+
+/* Button layout */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+/* General buttons */
+button {
+    height: 60px;
+    border: none;
+    border-radius: 12px;
+    background: #334155;
+    color: white;
+    font-size: 21px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Hover effect */
+button:hover {
+    background: #475569;
+    transform: scale(1.05);
+}
+
+/* Click animation */
+button:active {
+    transform: scale(0.95);
+}
+
+/* Operator buttons */
+.operator {
+    background: #6366f1;
+}
+
+.operator:hover {
+    background: #4f46e5;
+}
+
+/* Clear button */
+.clear {
+    background: #ef4444;
+}
+
+.clear:hover {
+    background: #dc2626;
+}
+
+/* Equal button */
+.equal {
+    background: #22c55e;
+    grid-column: span 2;
+}
+
+.equal:hover {
+    background: #16a34a;
+}
+
+/* Delete button */
+.delete {
+    background: #f59e0b;
+}
+
+/* Responsive design */
+@media (max-width: 400px) {
+    .calculator {
+        width: 90%;
+        padding: 18px;
+    }
+
+    button {
+        height: 55px;
+    }
+}
